@@ -1,0 +1,6 @@
+{
+  "name": "Student Nest",
+  "description": "Everything a student needs, in one place. Complete academic productivity suite with 14 student tools, local offline storage, and no login required.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

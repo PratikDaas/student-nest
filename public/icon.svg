@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="nestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#1e3a8a" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Background rounded squircle -->
+  <rect width="512" height="512" rx="128" fill="url(#nestGrad)"/>
+
+  <!-- Subtle inner nesting rings (representing shelter, nest and growth) -->
+  <circle cx="256" cy="270" r="170" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="12"/>
+  <circle cx="256" cy="270" r="130" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="8"/>
+
+  <!-- Graduation Cap & Academic Emblem in Center -->
+  <g filter="url(#glow)">
+    <!-- Cap top diamond -->
+    <polygon points="256,120 400,195 256,270 112,195" fill="#ffffff" />
+    
+    <!-- Cap skull cap base -->
+    <path d="M168,225 L168,290 C168,340 344,340 344,290 L344,225 C316,252 286,265 256,265 C226,265 196,252 168,225 Z" fill="#e2e8f0" />
+    
+    <!-- Tassel ribbon & golden button -->
+    <circle cx="256" cy="195" r="14" fill="url(#goldGrad)" />
+    <path d="M256,195 Q375,215 390,285" fill="none" stroke="url(#goldGrad)" stroke-width="10" stroke-linecap="round"/>
+    <polygon points="384,280 396,280 393,325 387,325" fill="url(#goldGrad)" />
+    
+    <!-- Open Book / Nest Wings Base -->
+    <path d="M140,360 Q256,335 256,380 Q256,335 372,360 Q340,410 256,410 Q172,410 140,360 Z" fill="#ffffff" fill-opacity="0.95" />
+    <path d="M160,372 Q256,350 256,385 Q256,350 352,372" fill="none" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+    
+    <!-- Central spark of knowledge -->
+    <polygon points="256,325 260,337 272,340 260,344 256,356 251,344 240,340 251,337" fill="url(#goldGrad)"/>
+  </g>
+</svg>
